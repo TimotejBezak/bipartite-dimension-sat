@@ -28,7 +28,7 @@ V prípade splniteľnosti pomocou hodnôt prvovýrokov skonštruujem množiny $a
 Na prvom riadku sú dve čísla n,m, označujúce postupne počet vrcholov a počet hrán vstupného grafu. Na ďalších m riadkoch sú dvojice čísel z intervalu [0,n) označujúce hranu medzi danými dvoma vrcholmi.
 
 Napríklad:
-'''text
+```text
 6 12
 1 2
 1 3
@@ -42,11 +42,11 @@ Napríklad:
 4 5
 4 0
 5 0
-'''
+```
 (bipartitná dimenzia je 2)
 
 Tento vstup trval viac ako 30 sekúnd (dlhšie sa mi nechcelo čakať) (je to $K_10$):
-'''text
+```
 10 45
 0 1
 0 2
@@ -93,7 +93,7 @@ Tento vstup trval viac ako 30 sekúnd (dlhšie sa mi nechcelo čakať) (je to $K
 7 8
 7 9
 8 9
-'''
+```
 
 **Formát výstupu**
 
